@@ -1,8 +1,8 @@
 = Publish
 
-== Art pipeline
+== Art Pipeline
 
-See Art Pipeline for content updates
+See [Art Pipeline](https://github.com/Indigemoji-Australia/indigemoji-app/wiki/Art-Pipeline) for content updates
 
 == Code
 
