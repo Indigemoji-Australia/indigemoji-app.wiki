@@ -1,5 +1,9 @@
 = Publish
 
+== Art pipeline
+
+See Art Pipeline for content updates
+
 == Code
 
 Update new version and record in build history
