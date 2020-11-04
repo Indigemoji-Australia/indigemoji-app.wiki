@@ -17,7 +17,7 @@ QA on both simulators
 * npm run ios (OX only)
 
 == Android Studio
-
+* Create or locate local my-upload-key.keystore file and password (for next step)
 * Build | Generate Signed Bundle or API | Android App Bundle | Next
 Confirm
 
